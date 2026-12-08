@@ -1,0 +1,9 @@
+{
+  "name": "uvic-squash-booker",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Safari userscript: day grid and tap-to-book for UVic CARSA squash courts",
+  "scripts": {
+    "test": "node --test"
+  }
+}
